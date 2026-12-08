@@ -23,3 +23,7 @@
 - A second widget listing the last inbound events (needs a small in-memory
   log).
 - A `sync` webhook answering the IFTTT request with the outputs of a scene.
+
+## Decisions
+
+- 2026-12-08 — Logo: permitted; IFTTT logo drawn in the footer of https://ifttt.com/ (inline SVG, aria-label IFTTT, saved as is to assets/logo.svg); the terms (https://ifttt.com/terms) only ask to follow trademark rules of the Content, no clause against logos, no brand or press page found; holder read in the terms: IFTTT, Inc.

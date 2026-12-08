@@ -3,8 +3,7 @@
 **Connecteur non officiel, sans lien avec IFTTT.** Il relie les scènes de
 Gladys au [service Webhooks d'IFTTT](https://ifttt.com/maker_webhooks) : une
 scène peut déclencher n'importe quel applet à l'écoute d'un nom d'événement et,
-avec Gladys Plus, un applet peut lancer une scène Gladys. IFTTT est une marque
-d'IFTTT Inc.
+avec Gladys Plus, un applet peut lancer une scène Gladys.
 
 ## Ce que vous obtenez
 
@@ -89,3 +88,5 @@ déclenche l'événement de ses réglages (avec une `value1` facultative). Coche
 L'intégration n'envoie à IFTTT que ce que vos scènes mettent dans les
 événements. La clé est stockée chiffrée par Gladys et ne quitte jamais votre
 instance, sauf pour joindre `maker.ifttt.com`.
+
+IFTTT et son logo sont des marques d'IFTTT, Inc. Cette intégration est non officielle, sans lien avec IFTTT, Inc. ni approuvée par IFTTT, Inc.

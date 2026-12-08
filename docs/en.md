@@ -3,7 +3,7 @@
 **Unofficial connector, not affiliated with IFTTT.** It links Gladys scenes to
 the [IFTTT Webhooks service](https://ifttt.com/maker_webhooks): a scene can
 trigger any applet listening to an event name, and, with Gladys Plus, an
-applet can start a Gladys scene. IFTTT is a trademark of IFTTT Inc.
+applet can start a Gladys scene.
 
 ## What you get
 
@@ -86,3 +86,5 @@ for confirmation** for an action with consequences.
 The integration sends IFTTT only what your scenes put in the events. The key
 is stored encrypted by Gladys and never leaves your instance except to reach
 `maker.ifttt.com`.
+
+IFTTT and its logo are trademarks of IFTTT, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by IFTTT, Inc.
